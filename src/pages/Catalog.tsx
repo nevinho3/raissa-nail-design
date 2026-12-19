@@ -9,7 +9,8 @@ import catalogFrancesa from "@/assets/catalog-francesa.jpg";
 import catalogManutencao from "@/assets/catalog-manutencao.jpg";
 import catalogPedicure from "@/assets/catalog-pedicure.jpg";
 import catalogRoidas from "@/assets/catalog-roidas.jpg";
-import ElaborateDecorations from "@/components/ElaborateDecorations";
+import chromeDecoration from "@/assets/decoracao-elaborada-cromado.jpg.asset.json";
+import floralDecoration from "@/assets/decoracao-elaborada-flor.jpg.asset.json";
 
 const WHATSAPP = "https://wa.link/k0zdxw";
 
@@ -179,19 +180,26 @@ const Catalog = () => {
             {[
               {
                 title: "Decoração simples",
-                img: catalogFrancesa,
+                images: [{ src: catalogFrancesa, alt: "Decoração simples" }],
                 items: ["Francesinha simples", "Cor sólida", "Glitter básico"],
               },
               {
                 title: "Decoração elaborada",
-                img: catalogHero,
+                images: [
+                  { src: chromeDecoration.url, alt: "Decoração elaborada com cromado prateado e pedraria" },
+                  { src: floralDecoration.url, alt: "Decoração elaborada com flor em relevo e detalhes pretos" },
+                ],
                 items: ["Nail art e desenhos", "Pedraria e cromado na fibra de vidro", "Decorações mais trabalhadas"],
               },
             ].map((item, i) => (
               <Reveal key={item.title} delay={i * 150}>
                 <div className="group relative bg-card border border-border rounded-2xl overflow-hidden hover:border-primary/50 transition-all duration-500 hover:-translate-y-1 h-full">
-                  <div className="aspect-[4/3] overflow-hidden">
-                    <img src={item.img} alt={item.title} loading="lazy" className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" />
+                  <div className={`aspect-[4/3] overflow-hidden grid ${item.images.length > 1 ? "grid-cols-2 gap-1" : "grid-cols-1"}`}>
+                    {item.images.map((image) => (
+                      <div key={image.src} className="h-full min-h-0 overflow-hidden">
+                        <img src={image.src} alt={image.alt} loading="lazy" decoding="async" className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" />
+                      </div>
+                    ))}
                   </div>
                   <div className="p-6">
                     <h3 className="font-heading text-2xl font-semibold mb-4 text-center">{item.title}</h3>
@@ -208,12 +216,6 @@ const Catalog = () => {
               </Reveal>
             ))}
           </div>
-        </div>
-      </section>
-
-      <section className="pb-20 bg-gradient-dark">
-        <div className="container">
-          <ElaborateDecorations />
         </div>
       </section>
 

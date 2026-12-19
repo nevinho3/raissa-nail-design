@@ -1,6 +1,5 @@
 import { CalendarClock, Check, Gem, Sparkles, Wrench } from "lucide-react";
 import { useScrollReveal } from "@/hooks/useScrollReveal";
-import ElaborateDecorations from "@/components/ElaborateDecorations";
 
 const simpleDecoration = ["Francesinha simples", "Cor sólida", "Glitter básico"];
 
@@ -129,8 +128,6 @@ const PricingSection = () => {
             <p className="text-gradient-gold font-heading text-4xl font-bold shrink-0">R$ 70,00</p>
           </div>
         </div>
-
-        <ElaborateDecorations />
 
         <div
           ref={maintenanceRef}

@@ -5,12 +5,13 @@ import { useEffect } from "react";
 import catalogHero from "@/assets/catalog-hero.jpg";
 import catalogFibra from "@/assets/catalog-fibra.jpg";
 import catalogBanho from "@/assets/catalog-banho.jpg";
-import catalogFrancesa from "@/assets/catalog-francesa.jpg";
 import catalogManutencao from "@/assets/catalog-manutencao.jpg";
 import catalogPedicure from "@/assets/catalog-pedicure.jpg";
 import catalogRoidas from "@/assets/catalog-roidas.jpg";
 import chromeDecoration from "@/assets/decoracao-elaborada-cromado.jpg.asset.json";
 import floralDecoration from "@/assets/decoracao-elaborada-flor.jpg.asset.json";
+import simpleFlowers from "@/assets/decoracao-simples-flores.jpg.asset.json";
+import simpleGold from "@/assets/decoracao-simples-dourado.jpg.asset.json";
 
 const WHATSAPP = "https://wa.link/k0zdxw";
 
@@ -180,7 +181,10 @@ const Catalog = () => {
             {[
               {
                 title: "Decoração simples",
-                images: [{ src: catalogFrancesa, alt: "Decoração simples" }],
+                images: [
+                  { src: simpleFlowers.url, alt: "Decoração simples com flores delicadas" },
+                  { src: simpleGold.url, alt: "Decoração simples com detalhes dourados" },
+                ],
                 items: ["Francesinha simples", "Cor sólida", "Glitter básico"],
               },
               {

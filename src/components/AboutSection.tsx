@@ -30,8 +30,8 @@ const AboutSection = () => {
             feita com <strong className="text-foreground">amor, dedicação e os melhores materiais</strong>.
           </p>
           <p className="text-muted-foreground font-body leading-relaxed">
-            Aqui em Orocó-PE, construí meu espaço pensando no seu conforto. Um ambiente acolhedor onde
-            você pode relaxar, se sentir especial e sair com as unhas dos seus sonhos. ✨
+            Agora atendendo na Bahia, quero oferecer uma experiência acolhedora onde você possa relaxar,
+            se sentir especial e sair com as unhas dos seus sonhos. ✨
           </p>
         </div>
       </div>

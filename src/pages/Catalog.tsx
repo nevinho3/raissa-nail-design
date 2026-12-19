@@ -4,10 +4,8 @@ import { useScrollReveal } from "@/hooks/useScrollReveal";
 import { useEffect } from "react";
 import catalogHero from "@/assets/catalog-hero.jpg";
 import catalogFibra from "@/assets/catalog-fibra.jpg";
-import catalogBlindagem from "@/assets/catalog-blindagem.jpg";
 import catalogBanho from "@/assets/catalog-banho.jpg";
 import catalogFrancesa from "@/assets/catalog-francesa.jpg";
-import catalogGelBranco from "@/assets/catalog-gel-branco.jpg";
 import catalogManutencao from "@/assets/catalog-manutencao.jpg";
 import catalogPedicure from "@/assets/catalog-pedicure.jpg";
 import catalogRoidas from "@/assets/catalog-roidas.jpg";
@@ -134,70 +132,76 @@ const Catalog = () => {
               <p className="text-muted-foreground font-body">Três técnicas, infinitas possibilidades.</p>
             </div>
           </Reveal>
-          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6 max-w-6xl mx-auto">
             <ServiceCard
               image={catalogFibra}
               title="Fibra de Vidro"
-              price="R$130"
-              pitch="Para quem quer unhas naturais, resistentes e elegantes."
+              price="R$130–150"
+              pitch="Para quem quer unhas naturais, resistentes e elegantes, com decoração simples ou bem elaborada."
               benefits={["Alta durabilidade", "Acabamento fino", "Visual natural"]}
               delay={0}
             />
             <ServiceCard
-              image={catalogBlindagem}
-              title="Blindagem"
-              price="R$80"
-              pitch="Naturalidade, perfeito para qualquer formato, procedimento rápido."
-              benefits={["Visual natural", "Perfeito para qualquer formato", "Procedimento rápido"]}
+              image={catalogBanho}
+              title="Banho em Gel"
+              price="R$90–110"
+              pitch="Perfeito para quem já tem unhas e quer fortalecer e dar brilho, com decoração simples ou elaborada."
+              benefits={["Proteção da unha natural", "Mais resistência", "Aparência saudável"]}
               delay={150}
             />
             <ServiceCard
-              image={catalogBanho}
-              title="Banho em Gel"
-              price="R$90"
-              pitch="Perfeito para quem já tem unhas e quer fortalecer e dar brilho."
-              benefits={["Proteção da unha natural", "Mais resistência", "Aparência saudável"]}
+              image={catalogPedicure}
+              title="Pedicure em Gel"
+              price="R$70"
+              pitch="Valor único, já com tudo incluso."
+              benefits={["Hidratação profunda", "Esmaltação em gel longa duração", "Acabamento impecável"]}
               delay={300}
             />
-            <ServiceCard
-              image={catalogPedicure}
-              title="Pedicure + Esmaltação em gel"
-              price="R$40"
-              pitch="Cuidado completo para seus pés com esmaltação em gel duradoura e brilhante."
-              benefits={["Hidratação profunda", "Esmaltação em gel longa duração", "Acabamento impecável"]}
-              delay={450}
-            />
-
           </div>
         </div>
       </section>
 
-      {/* Personalize */}
+      {/* Diferença entre decorações */}
       <section className="py-20 bg-gradient-dark">
         <div className="container">
           <Reveal>
             <div className="text-center mb-12">
               <h2 className="text-3xl md:text-5xl font-heading font-bold mb-3">
-                ✨ Personalize suas <span className="text-gradient-gold italic">unhas</span>
+                ✨ Decoração simples ou <span className="text-gradient-gold italic">elaborada?</span>
               </h2>
-              <p className="text-muted-foreground font-body">Detalhes que fazem suas unhas chamarem atenção de verdade.</p>
+              <p className="text-muted-foreground font-body max-w-xl mx-auto">
+                O nível de detalhamento define o valor. Decorações elaboradas exigem mais tempo, técnica e cuidado em cada detalhe.
+              </p>
             </div>
           </Reveal>
-          <div className="grid md:grid-cols-3 gap-6 max-w-4xl mx-auto">
+          <div className="grid md:grid-cols-2 gap-6 max-w-4xl mx-auto">
             {[
-              { icon: "💎", title: "Francesa 3D", price: "R$20", img: catalogFrancesa },
-              { icon: "✨", title: "Encapsulada", price: "R$20", img: catalogHero },
-              { icon: "🤍", title: "Gel branco", price: "R$30", img: catalogGelBranco },
+              {
+                title: "Decoração simples",
+                img: catalogFrancesa,
+                items: ["Francesinha simples", "Cor sólida", "Glitter básico"],
+              },
+              {
+                title: "Decoração elaborada",
+                img: catalogHero,
+                items: ["Nail art e desenhos", "Pedraria e cromado na fibra de vidro", "Decorações mais trabalhadas"],
+              },
             ].map((item, i) => (
-              <Reveal key={item.title} delay={i * 120}>
-                <div className="group relative bg-card border border-border rounded-2xl overflow-hidden hover:border-primary/50 transition-all duration-500 hover:-translate-y-1">
+              <Reveal key={item.title} delay={i * 150}>
+                <div className="group relative bg-card border border-border rounded-2xl overflow-hidden hover:border-primary/50 transition-all duration-500 hover:-translate-y-1 h-full">
                   <div className="aspect-[4/3] overflow-hidden">
                     <img src={item.img} alt={item.title} loading="lazy" className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" />
                   </div>
-                  <div className="p-5 text-center">
-                    <div className="text-3xl mb-2">{item.icon}</div>
-                    <h3 className="font-heading text-lg font-semibold mb-1">{item.title}</h3>
-                    <p className="text-gradient-gold font-heading font-bold text-xl">{item.price}</p>
+                  <div className="p-6">
+                    <h3 className="font-heading text-2xl font-semibold mb-4 text-center">{item.title}</h3>
+                    <ul className="space-y-2">
+                      {item.items.map((detail) => (
+                        <li key={detail} className="flex items-start gap-2 text-sm font-body text-muted-foreground">
+                          <Check className="w-4 h-4 text-primary mt-0.5 shrink-0" />
+                          <span>{detail}</span>
+                        </li>
+                      ))}
+                    </ul>
                   </div>
                 </div>
               </Reveal>
@@ -276,14 +280,13 @@ const Catalog = () => {
               <div className="p-7">
                 <div className="flex items-center gap-2 mb-3">
                   <RotateCw className="w-5 h-5 text-primary" />
-                  <h3 className="font-heading text-2xl font-bold">Manutenção</h3>
+                  <h3 className="font-heading text-2xl font-bold">Regras de Manutenção</h3>
                 </div>
-                <p className="text-sm text-muted-foreground font-body mb-4">
-                  Para manter suas unhas sempre bonitas:
-                </p>
-                <ul className="space-y-2 text-sm font-body">
-                  <li className="flex gap-2"><Check className="w-4 h-4 text-primary mt-0.5" />Manutenção a cada 30 dias</li>
-                  <li className="flex gap-2"><Check className="w-4 h-4 text-primary mt-0.5" />Em casos específicos, pode ser necessário antes</li>
+                <ul className="space-y-3 text-sm font-body">
+                  <li className="flex gap-2"><Check className="w-4 h-4 text-primary mt-0.5 shrink-0" /><span>A manutenção deve ser feita em até <strong>36 dias</strong> após a aplicação.</span></li>
+                  <li className="flex gap-2"><Check className="w-4 h-4 text-primary mt-0.5 shrink-0" /><span>São 30 dias de prazo + 6 dias para você se organizar financeiramente e escolher um dia com calma para agendar.</span></li>
+                  <li className="flex gap-2"><Check className="w-4 h-4 text-primary mt-0.5 shrink-0" /><span>Após os 36 dias, será considerada nova aplicação e cobrado o valor do procedimento escolhido.</span></li>
+                  <li className="flex gap-2"><Check className="w-4 h-4 text-primary mt-0.5 shrink-0" /><span>Unhas faltando ou quebradas: <strong>R$ 10,00 por unha</strong> para reparo.</span></li>
                 </ul>
               </div>
             </div>

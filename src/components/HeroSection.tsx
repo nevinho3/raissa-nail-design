@@ -1,4 +1,4 @@
-import { Star } from "lucide-react";
+import { MapPin } from "lucide-react";
 
 const HeroSection = () => {
   return (
@@ -18,9 +18,9 @@ const HeroSection = () => {
         <div className="max-w-2xl space-y-6 animate-fade-up">
           {/* Badge */}
           <div className="inline-flex items-center gap-2 bg-muted/60 backdrop-blur-sm border border-border rounded-full px-4 py-2">
-            <Star className="w-4 h-4 text-gold fill-gold" />
+            <MapPin className="w-4 h-4 text-primary" />
             <span className="text-sm font-body text-muted-foreground">
-              +100 clientes satisfeitas em Orocó-PE
+              Nail Designer na Bahia
             </span>
           </div>
 
@@ -62,29 +62,6 @@ const HeroSection = () => {
             </a>
           </div>
 
-          {/* Social proof mini */}
-          <div className="flex items-center gap-4 pt-4 animate-fade-up-delay-2">
-            <div className="flex -space-x-2">
-              {[1, 2, 3, 4].map((i) => (
-                <div
-                  key={i}
-                  className="w-10 h-10 rounded-full bg-muted border-2 border-background flex items-center justify-center text-xs font-body text-muted-foreground"
-                >
-                  {["👩", "💅", "💖", "✨"][i - 1]}
-                </div>
-              ))}
-            </div>
-            <div>
-              <div className="flex text-gold">
-                {[...Array(5)].map((_, i) => (
-                  <Star key={i} className="w-4 h-4 fill-current" />
-                ))}
-              </div>
-              <p className="text-xs text-muted-foreground font-body">
-                5.0 · Avaliação das clientes
-              </p>
-            </div>
-          </div>
         </div>
       </div>
     </section>

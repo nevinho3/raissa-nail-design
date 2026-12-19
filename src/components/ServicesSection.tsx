@@ -6,7 +6,7 @@ const serviceGroups = [
     icon: Heart, title: "💖 Básico",
     services: [
       { name: "Manicure", desc: "Cuidado completo para mãos impecáveis", benefit: "Mãos sempre bem cuidadas" },
-      { name: "Pedicure", desc: "Tratamento detalhado para seus pés", benefit: "Pés saudáveis e bonitos" },
+      { name: "Pedicure em Gel", desc: "Cuidado completo com acabamento em gel", benefit: "Valor único, com tudo incluso" },
     ],
   },
   {
@@ -14,7 +14,6 @@ const serviceGroups = [
     services: [
       { name: "Alongamento", desc: "Unhas longas e resistentes como você sonha", benefit: "Resultado que impressiona" },
       { name: "Banho de Gel", desc: "Brilho intenso e proteção duradoura", benefit: "Durabilidade de até 30 dias" },
-      { name: "Blindagem", desc: "Fortalecimento e nutrição das unhas", benefit: "Unhas mais fortes e saudáveis" },
     ],
   },
   {

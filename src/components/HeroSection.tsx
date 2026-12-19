@@ -20,7 +20,7 @@ const HeroSection = () => {
           <div className="inline-flex items-center gap-2 bg-muted/60 backdrop-blur-sm border border-border rounded-full px-4 py-2">
             <MapPin className="w-4 h-4 text-primary" />
             <span className="text-sm font-body text-muted-foreground">
-              Nail Designer na Bahia
+              Bahia Árvore 1
             </span>
           </div>
 

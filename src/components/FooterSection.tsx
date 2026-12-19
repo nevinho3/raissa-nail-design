@@ -9,7 +9,7 @@ const FooterSection = () => {
             <span className="text-gradient-gold">Raissa</span>{" "}
             <span className="text-foreground/60 text-sm font-body">Nail Designer</span>
           </p>
-          <p className="text-xs text-muted-foreground font-body">Bahia · Transformando unhas e autoestima</p>
+          <p className="text-xs text-muted-foreground font-body">Bahia Árvore 1 · Transformando unhas e autoestima</p>
         </div>
         <div className="flex items-center gap-4">
           <a

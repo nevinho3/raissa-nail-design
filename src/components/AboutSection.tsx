@@ -30,7 +30,7 @@ const AboutSection = () => {
             feita com <strong className="text-foreground">amor, dedicação e os melhores materiais</strong>.
           </p>
           <p className="text-muted-foreground font-body leading-relaxed">
-            Agora atendendo na Bahia, quero oferecer uma experiência acolhedora onde você possa relaxar,
+            Agora atendendo em Bahia Árvore 1, quero oferecer uma experiência acolhedora onde você possa relaxar,
             se sentir especial e sair com as unhas dos seus sonhos. ✨
           </p>
         </div>

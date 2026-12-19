@@ -9,6 +9,7 @@ import catalogFrancesa from "@/assets/catalog-francesa.jpg";
 import catalogManutencao from "@/assets/catalog-manutencao.jpg";
 import catalogPedicure from "@/assets/catalog-pedicure.jpg";
 import catalogRoidas from "@/assets/catalog-roidas.jpg";
+import ElaborateDecorations from "@/components/ElaborateDecorations";
 
 const WHATSAPP = "https://wa.link/k0zdxw";
 
@@ -207,6 +208,12 @@ const Catalog = () => {
               </Reveal>
             ))}
           </div>
+        </div>
+      </section>
+
+      <section className="pb-20 bg-gradient-dark">
+        <div className="container">
+          <ElaborateDecorations />
         </div>
       </section>
 
